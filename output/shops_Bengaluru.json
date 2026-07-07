@@ -1,0 +1,784 @@
+{
+  "source": "OpenStreetMap",
+  "generated_at": "2026-07-06T12:53:51.455608+00:00",
+  "cities": [
+    "Bangalore",
+    "Tumkur"
+  ],
+  "categories": [
+    "Convenience Store",
+    "Dairy Supply Store",
+    "Department Store",
+    "Discount Store",
+    "General Store",
+    "Grocery Store",
+    "Hypermarket",
+    "Imported Goods Store",
+    "Organic Store",
+    "Supermarket",
+    "Wholesale Store"
+  ],
+  "total_shops": 95,
+  "shops": [
+    {
+      "shop_name": "Ragam Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918028475211",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/1001586416"
+    },
+    {
+      "shop_name": "More",
+      "category": "Supermarket",
+      "phone_number": "+918041229818",
+      "city": "Bangalore",
+      "address": "593, A E C S Layout, Kundalahalli, Banglore - 560066",
+      "osm_id": "node/1085578886"
+    },
+    {
+      "shop_name": "Homeneeds",
+      "category": "Supermarket",
+      "phone_number": "+918033618025",
+      "city": "Bangalore",
+      "address": "107, 7th Main Road, Bangalore, 560076",
+      "osm_id": "node/1388103622"
+    },
+    {
+      "shop_name": "Ashirwad Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918065333340",
+      "city": "Bangalore",
+      "address": "284, 7th Main Road, Bengaluru, 560076",
+      "osm_id": "node/1474819351"
+    },
+    {
+      "shop_name": "Nilgiri's",
+      "category": "Supermarket",
+      "phone_number": "+918028520696",
+      "city": "Bangalore",
+      "address": "156, Neeladri Road, Bangalore, 560100",
+      "osm_id": "node/1586948313"
+    },
+    {
+      "shop_name": "More Store",
+      "category": "Convenience Store",
+      "phone_number": "+918064535780",
+      "city": "Bangalore",
+      "address": "145, 5th Main Road, Malleshpalya, 560075",
+      "osm_id": "node/1675529723"
+    },
+    {
+      "shop_name": "Burma Supernarket",
+      "category": "Supermarket",
+      "phone_number": "+918025340194",
+      "city": "Bangalore",
+      "address": "116, Malleshpalya Main Road, Bengaluru, 560075",
+      "osm_id": "node/1776312874"
+    },
+    {
+      "shop_name": "Pearl City Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918041534792",
+      "city": "Bangalore",
+      "address": "3/6, Devarachikkanahalli Road, Bangalore, 560076",
+      "osm_id": "node/1989246820"
+    },
+    {
+      "shop_name": "Family Mall",
+      "category": "Supermarket",
+      "phone_number": "+919886849999",
+      "city": "Bangalore",
+      "address": "Bangalore, 560017",
+      "osm_id": "node/2696373225"
+    },
+    {
+      "shop_name": "Nature's Basket",
+      "category": "Supermarket",
+      "phone_number": "+918041317401",
+      "city": "Bangalore",
+      "address": "Koramangala, Bengaluru, 560034",
+      "osm_id": "node/3955672810"
+    },
+    {
+      "shop_name": "Sri Vigneshwara Cyber Zone",
+      "category": "Convenience Store",
+      "phone_number": "+918049529411",
+      "city": "Bangalore",
+      "address": "Anantha Nagar Road, Bengaluru, 560100",
+      "osm_id": "node/4161532389"
+    },
+    {
+      "shop_name": "Celebrations",
+      "category": "Department Store",
+      "phone_number": "+919900114689",
+      "city": "Bangalore",
+      "address": "Chinmaya Mission Hospital Road",
+      "osm_id": "node/4272786389"
+    },
+    {
+      "shop_name": "Dlecta Foods Private Limited",
+      "category": "Dairy Supply Store",
+      "phone_number": "+917411177799",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/4272948388"
+    },
+    {
+      "shop_name": "Loyal World Retail Mart",
+      "category": "Supermarket",
+      "phone_number": "+918025746285",
+      "city": "Bangalore",
+      "address": "65/1, Central Jail Road, 560099",
+      "osm_id": "node/4273047590"
+    },
+    {
+      "shop_name": "Grand City Supermarket",
+      "category": "Convenience Store",
+      "phone_number": "+918025639555",
+      "city": "Bangalore",
+      "address": "114/1, Green Elegance Apartment, Opposite Adarsh Palm Villas, Kaadubeesanahalli Rd, Devarabisanahalli, Doddakannelli, Bangalore, 560103",
+      "osm_id": "node/4445113182"
+    },
+    {
+      "shop_name": "Sri Venkateswara Provisions Store",
+      "category": "Department Store",
+      "phone_number": "+919880583577",
+      "city": "Bangalore",
+      "address": "5th Main, Agara Post, Sarjapur Main Rd, Ibbaluru, Iblur Village, Bellandur, Bengaluru, 560102",
+      "osm_id": "node/4446990610"
+    },
+    {
+      "shop_name": "Ideal Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+919686599611",
+      "city": "Bangalore",
+      "address": "Challaghatta, BENGALURU, 560037",
+      "osm_id": "node/4447086337"
+    },
+    {
+      "shop_name": "SLN Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918033569365",
+      "city": "Bangalore",
+      "address": "37/2, Viratnagar Main Road, Bangalore, 560068",
+      "osm_id": "node/4487950404"
+    },
+    {
+      "shop_name": "Madeena Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918033619929",
+      "city": "Bangalore",
+      "address": "11, Saunders Road, Bangalore, 560005",
+      "osm_id": "node/4488025973"
+    },
+    {
+      "shop_name": "Four Point Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918028522666",
+      "city": "Bangalore",
+      "address": "Concorde Anthuriums Building, Electronic City, Near Wipro Gate No.16, Bangalore, 560100",
+      "osm_id": "node/4488027413"
+    },
+    {
+      "shop_name": "Reliance Fresh",
+      "category": "Supermarket",
+      "phone_number": "+912240176400",
+      "city": "Bangalore",
+      "address": "Outer Ring Road, Marathhalli, Bangalore, 560037",
+      "osm_id": "node/4488069597"
+    },
+    {
+      "shop_name": "Ma Green Fresh",
+      "category": "Supermarket",
+      "phone_number": "+918025401309",
+      "city": "Bangalore",
+      "address": "9th main, Tulsi Theatre Road, Marathahalli, Bangalore, 560037",
+      "osm_id": "node/4488075100"
+    },
+    {
+      "shop_name": "Food Mart Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918041264215",
+      "city": "Bangalore",
+      "address": "Varthur Road, Marathahalli, Bangalore, 560037",
+      "osm_id": "node/4488081401"
+    },
+    {
+      "shop_name": "Athulya Home Needs",
+      "category": "Supermarket",
+      "phone_number": "+918040980585",
+      "city": "Bangalore",
+      "address": "11,12, Sgr Dental College Main Road, Munnekolala, Marathahalli, Bengaluru, 560037",
+      "osm_id": "node/4488134543"
+    },
+    {
+      "shop_name": "Shoba supermarket",
+      "category": "Supermarket",
+      "phone_number": "+919448879294",
+      "city": "Bangalore",
+      "address": "9th Main Road, Bengaluru, 560102",
+      "osm_id": "node/4488136102"
+    },
+    {
+      "shop_name": "Value Bazaar",
+      "category": "Supermarket",
+      "phone_number": "+918041615329",
+      "city": "Bangalore",
+      "address": "166, 3rd Cross Road Rajanna Colony, Marathahalli, Bangalore, 560037",
+      "osm_id": "node/4488313681"
+    },
+    {
+      "shop_name": "Miami Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918041316222",
+      "city": "Bangalore",
+      "address": "24, Munekollal, Bangalore, 560037",
+      "osm_id": "node/4488353602"
+    },
+    {
+      "shop_name": "Varity Bazar",
+      "category": "Supermarket",
+      "phone_number": "+919066264251",
+      "city": "Bangalore",
+      "address": "298/2, Thalakavery layout ,1st main road , Basava Nagar, Bangalore, 560037",
+      "osm_id": "node/4488364371"
+    },
+    {
+      "shop_name": "Relation Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918065778575",
+      "city": "Bangalore",
+      "address": "154, Shiridi Sai Nagar Main Road, 10th Cross, Kundalahalli, Bangalore, 560037",
+      "osm_id": "node/4488473950"
+    },
+    {
+      "shop_name": "Namdharis Fresh",
+      "category": "Supermarket",
+      "phone_number": "+919164286757",
+      "city": "Bangalore",
+      "address": "Sai Baba Temple Road, Kundanahalli Gate, Kundalahalli,, bangalore, 560071",
+      "osm_id": "node/4488481387"
+    },
+    {
+      "shop_name": "Plaza Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918025405115",
+      "city": "Bangalore",
+      "address": "102/2, Outer Ring Road  Narayana Reddy Building, Doddanekundi Extension, Bangalore, 560037",
+      "osm_id": "node/4488488457"
+    },
+    {
+      "shop_name": "Reliance Fresh",
+      "category": "Supermarket",
+      "phone_number": "+918041573392",
+      "city": "Bangalore",
+      "address": "55/373/2, BTM layout, Bengaluru, 560076",
+      "osm_id": "node/4489093093"
+    },
+    {
+      "shop_name": "The Big Market",
+      "category": "Supermarket",
+      "phone_number": "+918025733170",
+      "city": "Bangalore",
+      "address": "1, Kodichikkanahalli Road, Bangalore, 560068",
+      "osm_id": "node/4489162010"
+    },
+    {
+      "shop_name": "Span Retail",
+      "category": "Supermarket",
+      "phone_number": "+919535807361",
+      "city": "Bangalore",
+      "address": "929, Devarachikkanahalli Road, bangalore, 560076",
+      "osm_id": "node/4489678344"
+    },
+    {
+      "shop_name": "Heritage Fresh",
+      "category": "Supermarket",
+      "phone_number": "+914044249590",
+      "city": "Bangalore",
+      "address": "37/1, 16th Main Road, Bangalore, 560076",
+      "osm_id": "node/4489689941"
+    },
+    {
+      "shop_name": "Spencers Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918040365555",
+      "city": "Bangalore",
+      "address": "8, 80 Feet Road(Sir C.V. Raman Hospital Road), BENGALURU, 560008",
+      "osm_id": "node/4489711532"
+    },
+    {
+      "shop_name": "Allday Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918042332422",
+      "city": "Bangalore",
+      "address": "152, btm layout, bangalore, 560078",
+      "osm_id": "node/4489714047"
+    },
+    {
+      "shop_name": "Pick N Save The Wholesale Market",
+      "category": "Supermarket",
+      "phone_number": "+919738439315",
+      "city": "Bangalore",
+      "address": "15/2-1, Hosur Road, Bangalore, 560068",
+      "osm_id": "node/4489723447"
+    },
+    {
+      "shop_name": "Day To Day Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918762404850",
+      "city": "Bangalore",
+      "address": "12/14, Kodichikkanahalli Main Road, bangalore, 560076",
+      "osm_id": "node/4489724919"
+    },
+    {
+      "shop_name": "Star Bazaar",
+      "category": "Supermarket",
+      "phone_number": "+918025535222",
+      "city": "Bangalore",
+      "address": "H M Vibha Towers, Adugodi Road, Koramangala, Bangalore, 560034",
+      "osm_id": "node/4489768760"
+    },
+    {
+      "shop_name": "Reliance Fresh",
+      "category": "Supermarket",
+      "phone_number": "+918022965279",
+      "city": "Bangalore",
+      "address": "3/3, Begur Road, Bommanahalli, Bangalore, 560068",
+      "osm_id": "node/4489848125"
+    },
+    {
+      "shop_name": "Stop & Shop Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918033568467",
+      "city": "Bangalore",
+      "address": "No.108/109,, HosaRoad,Kasvanahalli, Sarjapur Road,, Bangalore, 560034",
+      "osm_id": "node/4489868917"
+    },
+    {
+      "shop_name": "Food Palace Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918033530209",
+      "city": "Bangalore",
+      "address": "No.1195/1276/82,, Suraamy Plaza, Outer Ring Road Bellandur, Bellandur,, bangalore, 560103",
+      "osm_id": "node/4489889293"
+    },
+    {
+      "shop_name": "Village Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918041534703",
+      "city": "Bangalore",
+      "address": "No 100, Wheelers Road, Cooke Town, Bangalore - 560005, Wheeler Road Extension, Bangalore, 560005",
+      "osm_id": "node/4490206308"
+    },
+    {
+      "shop_name": "Sansar departmental store",
+      "category": "Department Store",
+      "phone_number": "+919148554141",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/4635146996"
+    },
+    {
+      "shop_name": "Laxmi Home Appliances",
+      "category": "Department Store",
+      "phone_number": "+918025201121",
+      "city": "Bangalore",
+      "address": "409, 6th Main Road",
+      "osm_id": "node/4782984022"
+    },
+    {
+      "shop_name": "Patanjali Mega Store",
+      "category": "Supermarket",
+      "phone_number": "+917899672623",
+      "city": "Bangalore",
+      "address": "B Block, AECS Layout, 560037",
+      "osm_id": "node/4937041616"
+    },
+    {
+      "shop_name": "Sri Annapoorna Rice Traders",
+      "category": "Imported Goods Store",
+      "phone_number": "+918040957575",
+      "city": "Bangalore",
+      "address": "#157/10, Opp. S.R.K Paradise, Manipal County Road, Singasandra, 560068",
+      "osm_id": "node/5730901023"
+    },
+    {
+      "shop_name": "Shree Ramdev Medicals",
+      "category": "Supermarket",
+      "phone_number": "+919632173375",
+      "city": "Bangalore",
+      "address": "Sai Baba Temple Road, Bangalore, 560037",
+      "osm_id": "node/6690503526"
+    },
+    {
+      "shop_name": "FreshCo",
+      "category": "Supermarket",
+      "phone_number": "+9125577888",
+      "city": "Bangalore",
+      "address": "Haralur Road, Bengaluru, 560102",
+      "osm_id": "node/6698658815"
+    },
+    {
+      "shop_name": "City Food Point",
+      "category": "Convenience Store",
+      "phone_number": "+918762137942",
+      "city": "Bangalore",
+      "address": "2219, 80 Feet Rd, HAL 3rd Stage, Kodihalli",
+      "osm_id": "node/6815321885"
+    },
+    {
+      "shop_name": "Prakrida",
+      "category": "Wholesale Store",
+      "phone_number": "+919663029058",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/7976309351"
+    },
+    {
+      "shop_name": "Aqsa Dry Fruits",
+      "category": "Convenience Store",
+      "phone_number": "+919535192990",
+      "city": "Bangalore",
+      "address": "4, Haralur Road, 560102",
+      "osm_id": "node/8439422718"
+    },
+    {
+      "shop_name": "Big Bazaar",
+      "category": "Supermarket",
+      "phone_number": "+917795976949",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/9830902374"
+    },
+    {
+      "shop_name": "Srinidhi Mart",
+      "category": "Convenience Store",
+      "phone_number": "+919513095454",
+      "city": "Bangalore",
+      "address": "Ferns City Road",
+      "osm_id": "node/10019847618"
+    },
+    {
+      "shop_name": "G N Store",
+      "category": "Convenience Store",
+      "phone_number": "+919739654467",
+      "city": "Bangalore",
+      "address": "1st Cross, Bangalore, 560076",
+      "osm_id": "node/11338841699"
+    },
+    {
+      "shop_name": "Mahadev Store",
+      "category": "Convenience Store",
+      "phone_number": "+918072272029",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/11533112301"
+    },
+    {
+      "shop_name": "Raza Traders",
+      "category": "Supermarket",
+      "phone_number": "+918970290607",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/11734847628"
+    },
+    {
+      "shop_name": "Ravindranath Tagore Plywood and Laminates",
+      "category": "Imported Goods Store",
+      "phone_number": "+919980550451",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/12839738023"
+    },
+    {
+      "shop_name": "Danyuk Stores",
+      "category": "Organic Store",
+      "phone_number": "+919743120289",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/13525508607"
+    },
+    {
+      "shop_name": "Metro",
+      "category": "Wholesale Store",
+      "phone_number": "+918026082352",
+      "city": "Bangalore",
+      "address": "Survey No 33/1A, Bertana Agrahara, Begur, Hosur Road, Bangalore, 560100",
+      "osm_id": "way/250070608"
+    },
+    {
+      "shop_name": "MK Ahmed",
+      "category": "Supermarket",
+      "phone_number": "+918041572230",
+      "city": "Bangalore",
+      "address": "HSR Layout, Bangalore, 560102",
+      "osm_id": "way/343649633"
+    },
+    {
+      "shop_name": "Kiran General and Rice Store",
+      "category": "Supermarket",
+      "phone_number": "+919880241365",
+      "city": "Bangalore",
+      "address": "Bengaluru, 560100",
+      "osm_id": "way/347413110"
+    },
+    {
+      "shop_name": "MK Retail",
+      "category": "Supermarket",
+      "phone_number": "+918041254660",
+      "city": "Bangalore",
+      "address": "60 Feet Road, Bengaluru, 560037",
+      "osm_id": "way/354248620"
+    },
+    {
+      "shop_name": "FAB Hypermarket",
+      "category": "Supermarket",
+      "phone_number": "+918048544492",
+      "city": "Bangalore",
+      "address": "#58/1, Manipal County Road, bengaluru, 560068",
+      "osm_id": "way/708592741"
+    },
+    {
+      "shop_name": "Mango Hypermarket",
+      "category": "Supermarket",
+      "phone_number": "+919513314911",
+      "city": "Bangalore",
+      "address": "87/3, Gear School Road, 560103",
+      "osm_id": "way/1070483717"
+    },
+    {
+      "shop_name": "MBT Hypermart",
+      "category": "Supermarket",
+      "phone_number": "+916366683696",
+      "city": "Bangalore",
+      "address": "Hilalige Road, Andapura, 560099",
+      "osm_id": "way/1118865775"
+    },
+    {
+      "shop_name": "Kwality BIg Bazaar",
+      "category": "Convenience Store",
+      "phone_number": "+918023515851",
+      "city": "Bangalore",
+      "address": "51, 80 Feet Road, Rmv Extension,, Bangalore, 560094",
+      "osm_id": "node/1467362696"
+    },
+    {
+      "shop_name": "Maha Bazar",
+      "category": "Supermarket",
+      "phone_number": "+918033293209",
+      "city": "Bangalore",
+      "address": "New BEL Road, Bangalore, 560054",
+      "osm_id": "node/1999582217"
+    },
+    {
+      "shop_name": "Reliance Fresh",
+      "category": "Supermarket",
+      "phone_number": "+918022965183",
+      "city": "Bangalore",
+      "address": "Nagashettihalli, Sanjay Nagar,, Bangalore, 560094",
+      "osm_id": "node/2104341409"
+    },
+    {
+      "shop_name": "New Akshaya Mini Bazaar",
+      "category": "Supermarket",
+      "phone_number": "+918762059892",
+      "city": "Bangalore",
+      "address": "144/39, 11th Cross Road, 560010",
+      "osm_id": "node/4382905021"
+    },
+    {
+      "shop_name": "More For You",
+      "category": "Supermarket",
+      "phone_number": "+919845794196",
+      "city": "Bangalore",
+      "address": "12, SBM Colony, Tank Bund Road, Gokula Extension,, Bangalore, 560054",
+      "osm_id": "node/4488026117"
+    },
+    {
+      "shop_name": "New Kiran Super Bazar",
+      "category": "Supermarket",
+      "phone_number": "+919986875053",
+      "city": "Bangalore",
+      "address": "901, MES Ring Road, Muthyala Nagar,, Bangalore, 560054",
+      "osm_id": "node/4488039310"
+    },
+    {
+      "shop_name": "SLN Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918033569365",
+      "city": "Bangalore",
+      "address": "37/2, Virat Nagar Main Road, Roopen Agrahara, bangalore",
+      "osm_id": "node/4488073917"
+    },
+    {
+      "shop_name": "Shopping Day",
+      "category": "Supermarket",
+      "phone_number": "+918277015000",
+      "city": "Bangalore",
+      "address": "No.185/186,, RMV 2nd Stage, 80 Feet Road, Ashwanthnagar, Sanjay Nagar,, Bangalore, 560094",
+      "osm_id": "node/4488099156"
+    },
+    {
+      "shop_name": "I Mart",
+      "category": "Supermarket",
+      "phone_number": "+918039629225",
+      "city": "Bangalore",
+      "address": "10, Muthyalamma Nagar 1st Main Road, Bengaluru, 560054",
+      "osm_id": "node/4488602509"
+    },
+    {
+      "shop_name": "Sri Balaji Planet Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+918033643031",
+      "city": "Bangalore",
+      "address": "2/3, Lakshmipura Main Road, Bangalore, 562123",
+      "osm_id": "node/4489117708"
+    },
+    {
+      "shop_name": "Devi's Shop",
+      "category": "Supermarket",
+      "phone_number": "+919686196193",
+      "city": "Bangalore",
+      "address": "15th, 6th A Main Road, Bangalore, 560064",
+      "osm_id": "node/4490312589"
+    },
+    {
+      "shop_name": "Dazzle Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918028461448",
+      "city": "Bangalore",
+      "address": "2052, 13th B Main Road, Bengaluru, Karnataka, 560064",
+      "osm_id": "node/4490370542"
+    },
+    {
+      "shop_name": "Sri Skanda Buy 'N' Save",
+      "category": "Supermarket",
+      "phone_number": "+919008331432",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/9385283731"
+    },
+    {
+      "shop_name": "Daily Baskett",
+      "category": "Convenience Store",
+      "phone_number": "+918042164155",
+      "city": "Bangalore",
+      "address": "26/1, Dr Rajkumar Road",
+      "osm_id": "node/11174378128"
+    },
+    {
+      "shop_name": "Sri Durga Provision Store",
+      "category": "Convenience Store",
+      "phone_number": "+919880049100",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/11445715442"
+    },
+    {
+      "shop_name": "Royalmart Supermarket Abbigere",
+      "category": "Supermarket",
+      "phone_number": "+918150948999",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/12574189997"
+    },
+    {
+      "shop_name": "Resilience Kart",
+      "category": "Wholesale Store",
+      "phone_number": "+917899338432",
+      "city": "Bangalore",
+      "address": "",
+      "osm_id": "node/13076085261"
+    },
+    {
+      "shop_name": "Spar",
+      "category": "Supermarket",
+      "phone_number": "+918067294041",
+      "city": "Bangalore",
+      "address": "Survey No. 132P, 133P, & 134P, Nagawara Junction, Manayata Tech Park, Thanisandra Main Road, Bangalore, 560077",
+      "osm_id": "node/4443700234"
+    },
+    {
+      "shop_name": "Samarth Rice Traders",
+      "category": "Supermarket",
+      "phone_number": "+918033293546",
+      "city": "Bangalore",
+      "address": "21, Banaswadi Main Road, Bangalore, 560043",
+      "osm_id": "node/4488027411"
+    },
+    {
+      "shop_name": "Ahmeds Retail",
+      "category": "Supermarket",
+      "phone_number": "+918023656566",
+      "city": "Bangalore",
+      "address": "18, Dinnur Main Road,Ambedkar Medical College Road, Bangalore, 560032",
+      "osm_id": "node/4488035144"
+    },
+    {
+      "shop_name": "Food Mart Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918050915836",
+      "city": "Bangalore",
+      "address": "14, Viviani Road  Near-Imarn Men's Wear, Frazer Town, Richards Town, Bangalore, 560005",
+      "osm_id": "node/4488175593"
+    },
+    {
+      "shop_name": "Fine Fare Departmental Store",
+      "category": "Supermarket",
+      "phone_number": "+918025446464",
+      "city": "Bangalore",
+      "address": "sri Krishna Complex, 80 Feet Road,2nd Block, HBR Layout,, Bangalore, 560043",
+      "osm_id": "node/4488216248"
+    },
+    {
+      "shop_name": "Home Magic Mini Bazar",
+      "category": "Supermarket",
+      "phone_number": "+918025666655",
+      "city": "Bangalore",
+      "address": "4, Shanthi Layout Main road,Akshya Nagar, Bangalore, 560016",
+      "osm_id": "node/4488596289"
+    },
+    {
+      "shop_name": "Buy Right Super Store",
+      "category": "Supermarket",
+      "phone_number": "+918033059773",
+      "city": "Bangalore",
+      "address": "No 30, Old Madras Road, Bangalore, 560036",
+      "osm_id": "node/4488600552"
+    },
+    {
+      "shop_name": "Seven Days Supermarket",
+      "category": "Supermarket",
+      "phone_number": "+919743257556",
+      "city": "Bangalore",
+      "address": "173, Hormavu Main Road, Bangalore, 560076",
+      "osm_id": "node/4489699996"
+    },
+    {
+      "shop_name": "Multi Mart Super Market",
+      "category": "Supermarket",
+      "phone_number": "+918105063226",
+      "city": "Bangalore",
+      "address": "No:55,,, Jakkur Main Road,, Shivanahalli,, Yelahanka,,, Bengaluru, Karnataka, 560064",
+      "osm_id": "node/4490349010"
+    },
+    {
+      "shop_name": "Freshmills",
+      "category": "Convenience Store",
+      "phone_number": "+919739059502",
+      "city": "Bangalore",
+      "address": "234, 6th A Main, Kalyan Nagar, Bengaluru, 560043",
+      "osm_id": "node/7658290170"
+    },
+    {
+      "shop_name": "Allday Hypermarket",
+      "category": "Supermarket",
+      "phone_number": "+917090797970",
+      "city": "Bangalore",
+      "address": "Banjara Layout, Kalkere-Agara Main Rd, Horamavu Agara, Horamavu, Bengaluru, 560043",
+      "osm_id": "node/12497590561"
+    }
+  ]
+}

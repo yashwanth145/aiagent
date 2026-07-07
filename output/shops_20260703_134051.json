@@ -1,0 +1,83 @@
+{
+  "source": "OpenStreetMap",
+  "generated_at": "2026-07-03T13:40:51.084702+00:00",
+  "cities": [
+    "Bangalore",
+    "Tumkur"
+  ],
+  "total_shops": 9,
+  "shops": [
+    {
+      "shop_name": "Naveen Regency",
+      "category": "Hotel",
+      "phone_number": "+918162213377",
+      "city": "Tumkur",
+      "address": "Mahalakshmi Nagar, opp. APMC Yard NH 4, Tumkur",
+      "osm_id": "node/1973933536"
+    },
+    {
+      "shop_name": "District Hospital Blood Bank Tumkur",
+      "category": "Blood Bank",
+      "phone_number": "+918162257404",
+      "city": "Tumkur",
+      "address": "Tumkur, 572101",
+      "osm_id": "node/6893087463"
+    },
+    {
+      "shop_name": "Rotary Tumkur Central Belli Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+91816225277",
+      "city": "Tumkur",
+      "address": "Tumkur, 572101",
+      "osm_id": "node/6893087464"
+    },
+    {
+      "shop_name": "J.C. Voluntary Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+918162272980",
+      "city": "Tumkur",
+      "address": "Tumkur, 572101",
+      "osm_id": "node/6893087465"
+    },
+    {
+      "shop_name": "M/s. Sri Siddartha Medical College Hospital Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+919901669103",
+      "city": "Tumkur",
+      "address": "Bangalore, 562123",
+      "osm_id": "node/6893117592"
+    },
+    {
+      "shop_name": "Sri Shridevi Charitable Trust - Sreedevi Institute of Medical Sciences & Research Hospital Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+917259033424",
+      "city": "Tumkur",
+      "address": "Tumkur, 572106",
+      "osm_id": "node/6896421630"
+    },
+    {
+      "shop_name": "Vijaya Hospital Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+918162257762",
+      "city": "Tumkur",
+      "address": "Tumkur, 572102",
+      "osm_id": "node/6896421697"
+    },
+    {
+      "shop_name": "Sri Sidhartha Medical College Blood Bank",
+      "category": "Blood Bank",
+      "phone_number": "+918162278867",
+      "city": "Tumkur",
+      "address": "Tumkur, 572102",
+      "osm_id": "node/6905029936"
+    },
+    {
+      "shop_name": "Tumkur University",
+      "category": "University",
+      "phone_number": "+918162254546",
+      "city": "Tumkur",
+      "address": "",
+      "osm_id": "way/414312629"
+    }
+  ]
+}

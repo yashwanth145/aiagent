@@ -1,0 +1,22 @@
+{
+  "source": "OpenStreetMap",
+  "generated_at": "2026-07-06T13:02:51.961724+00:00",
+  "cities": [
+    "Tumkur"
+  ],
+  "categories": [
+    "Convenience Store",
+    "Dairy Supply Store",
+    "Department Store",
+    "Discount Store",
+    "General Store",
+    "Grocery Store",
+    "Hypermarket",
+    "Imported Goods Store",
+    "Organic Store",
+    "Supermarket",
+    "Wholesale Store"
+  ],
+  "total_shops": 0,
+  "shops": []
+}
